@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Interactivo de Simulación FANI",
+  "description": "Estación de monitoreo aeroespacial y laboratorio de simulación numérica interactiva para el análisis de Fenómenos Anómalos No Identificados (FANI / OVNIs). Implementa sistemas de ecuaciones, raíces, interpolación, integración y EDOs acopladas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
