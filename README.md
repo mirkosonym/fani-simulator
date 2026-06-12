@@ -25,7 +25,7 @@
 
 ## Descripción del Proyecto
 
-**FANI_NUMERYXLABS** es una aplicación interactiva de vanguardia desarrollada como el Proyecto Final de la materia **Métodos Numéricos (INF-373)** de la UMSA. 
+**FANI LABS** es una aplicación interactiva de vanguardia desarrollada como el Proyecto Final de la materia **Métodos Numéricos (INF-373)** de la UMSA. 
 
 La plataforma funciona como una estación de comando y simulación aeroespacial dedicada al estudio y modelado matemático de **Fenómenos Anómalos No Identificados (FANI / OVNIs)**. Utiliza rigurosos algoritmos de análisis numérico para proyectar trayectorias físicas, balances energéticos, blindaje defensivo e incluso el contagio de pánico y alarma social en contingencias de avistamientos masivos.
 
